@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Michał Olech — GitHub Profile</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,#071026 0%, #051025 100%); color:#e6eef8; margin:0; padding:32px; display:flex; align-items:center; justify-content:center;}
+    .container{width:960px; max-width:95%; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03)); border-radius:16px; box-shadow:0 10px 30px rgba(2,6,23,0.6); overflow:hidden}
+    header{padding:28px 32px; background:linear-gradient(90deg, rgba(124,58,237,0.15), rgba(14,165,233,0.06)); display:flex; flex-direction:column; align-items:flex-start; text-align:left;}
+    .banner{
+      background:linear-gradient(90deg,#7c3aed,#06b6d4);
+      padding:24px 32px;
+      border-radius:16px;
+      display:inline-block;
+      box-shadow:0 6px 20px rgba(0,0,0,0.3);
+    }
+    .banner h1{margin:0;font-size:40px;font-weight:800;color:#fff;}
+    .banner span, .banner strong{
+      font-weight:600;
+      background:linear-gradient(90deg,#a78bfa,#67e8f9);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    .banner p{margin-top:8px; font-size:15px; color:#e0e7ff;}
+    main{display:flex; gap:24px; padding:28px; flex-wrap:wrap;}
+    .col{flex:1; min-width:300px;}
+    .card{background:var(--card); border-radius:12px; padding:18px; box-shadow:inset 0 1px 0 rgba(255,255,255,0.02)}
+    h2{margin:0 0 12px 0; font-size:16px}
+    ul.stack{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px}
+    ul.stack li{background:var(--glass); padding:8px 12px; border-radius:999px; color:#dbeafe; font-weight:600; font-size:13px}
+    .about p{margin:8px 0; color:var(--muted)}
+    footer{padding:18px 32px; border-top:1px solid rgba(255,255,255,0.02); color:var(--muted); display:flex; justify-content:space-between; align-items:center}
+    a.link{color:#dbeafe; text-decoration:none; border-bottom:1px dashed rgba(219,234,254,0.06)}
+    .small{font-size:13px}
+    @media(max-width:720px){main{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="banner">
+        <h1><span>Hi, I'm</span> <strong>Michał</strong></h1>
+        <p>Computer Engineering • AI Enthusiast • Math lover</p>
+      </div>
+
+      <p style="margin-top:16px;color:var(--muted);font-size:15px;max-width:700px;">
+        🎓 I'm a Computer Engineering student at <strong>Cracow University of Technology</strong>, passionate about programming, artificial intelligence, and mathematics.
+      </p>
+    </header>
+
+    <main>
+      <div class="col">
+        <div class="card">
+          <h2>💡 Tech Stack</h2>
+          <ul class="stack" aria-label="Tech stack">
+            <li>C++</li>
+            <li>Python</li>
+            <li>Assembly</li>
+            <li>Java</li>
+            <li>SQL</li>
+            <li>VHDL</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>🌱 About me</h2>
+          <div class="about">
+            <p>🧮 I love mathematics and algorithmic thinking.</p>
+            <p>⚙️ I enjoy low-level programming and understanding how things work under the hood.</p>
+            <p>🚀 Currently focused on improving in AI and C++.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card">
+          <h2>📫 Get in touch</h2>
+          <ul style="margin-top:12px">
+            <li><strong>LinkedIn:</strong> <a class="link" href="https://www.linkedin.com/in/micha%C5%82-olech-174133390/" target="_blank" rel="noopener noreferrer">linkedin.com/in/michał-olech-174133390</a></li>
+            <li><strong>Email:</strong> <a class="link" href="mailto:michal.olech@student.pk.edu.pl">michal.olech@student.pk.edu.pl</a></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>🔥 Current focus</h2>
+          <p class="small">Developing my skills in Java, mastering AI fundamentals, and creating projects that combine software engineering with smart problem solving.</p>
+        </div>
+      </div>
+    </main>
+
+ 
+  </div>
+</body>
+</html>
